@@ -10,6 +10,7 @@
 > - 🛠️ **فهم كل خطوة وتشغيلها بإيدك:** [docs/RUN_LOCAL.md](docs/RUN_LOCAL.md)
 > - ✅ **نتايج الاختبارات:** [tests/TEST_REPORT.md](tests/TEST_REPORT.md) — والملفات الخام في [tests/results/](tests/results/)
 > - 📚 **ملف المذاكرة الكامل:** [docs/study/VELOX-Study-Guide.pdf](docs/study/VELOX-Study-Guide.pdf) — و**الخريطة التفاعلية:** [docs/study/velox-map.html](docs/study/velox-map.html) (نزّلها وافتحها في المتصفح)
+> - 🗺️ **Infographic المشروع (DEPI):** [docs/infographic/VELOX-Infographic.pdf](docs/infographic/VELOX-Infographic.pdf) — وصورة: [VELOX-Infographic.png](docs/infographic/VELOX-Infographic.png)
 > - 🖥️ **تشغيله على سيرفر (VPS / aaPanel):** [docs/deploy-vps/](docs/deploy-vps/)
 
 | | |
