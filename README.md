@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="docs/images/logo.png" alt="VELOX Logo" width="200" />
+<img src="VELOX-main/docs/images/logo.png" alt="VELOX Logo" width="200" />
 &nbsp;&nbsp;&nbsp;&nbsp;
-<img src="docs/images/team_logo.png" alt="Team Bytes5 Logo" width="160" />
+<img src="VELOX-main/docs/images/team_logo.png" alt="Team Bytes5 Logo" width="160" />
 
 # VELOX (v2.0.0)
 
