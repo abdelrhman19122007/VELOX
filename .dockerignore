@@ -1,7 +1,0 @@
-**/target
-**/node_modules
-backend/uploads
-legacy
-mobile/build
-.git
-.firebase
