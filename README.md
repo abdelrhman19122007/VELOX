@@ -71,9 +71,9 @@
 
 | Customer Portal — Home & Stores (`/app/`) | Admin Dashboard & Zone Management (`/admin/`) |
 | :---: | :---: |
-| ![Customer Home](docs/images/customer_home.png) | ![Admin Dashboard](docs/images/admin_dashboard.png) |
+| ![Customer Home](VELOX-main/docs/images/customer_home.png) | ![Admin Dashboard](VELOX-main/docs/images/admin_dashboard.png) |
 | **Customer Sign-In & Validation (`/app/`)** | **Cart, Wallet & Promo Checkout (`/app/`)** |
-| ![Customer Sign In](docs/images/customer_signin.png) | ![Checkout](docs/images/customer_checkout.png) |
+| ![Customer Sign In](VELOX-main/docs/images/customer_signin.png) | ![Checkout](VELOX-main/docs/images/customer_checkout.png) |
 
 ---
 
